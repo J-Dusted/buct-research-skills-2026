@@ -1,0 +1,42 @@
+{
+  "case_id": "TEST05",
+  "style_tokens": {
+    "font_family": "Arial",
+    "stroke_width": "1.5"
+  },
+  "asset_bindings": {
+    "series/series_a.svg": [
+      {
+        "target_id": "slot",
+        "asset": "series/reader.svg",
+        "stage": "read"
+      }
+    ],
+    "series/series_b.svg": [
+      {
+        "target_id": "slot",
+        "asset": "series/reader.svg",
+        "stage": "read"
+      }
+    ]
+  },
+  "protected_by_file": {
+    "series/series_a.svg": [
+      "N=24"
+    ],
+    "series/series_b.svg": [
+      "N=35"
+    ]
+  },
+  "target_svgs": [
+    "series/series_a.svg",
+    "series/series_b.svg"
+  ],
+  "color_remapping": {
+    "#bb0000": "#016e69",
+    "#0000ff": "#016e69"
+  },
+  "term_replacements": {
+    "Signal": "Response"
+  }
+}
